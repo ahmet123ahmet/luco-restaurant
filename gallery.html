@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>LUCO - Galeri</title>
+  <meta name="title" content="LUCO - Galeri">
+  <meta name="description" content="LUCO Restoran Galerisi - Restoranımızdan en taze ve eşsiz kareler.">
+
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Forum&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <style>
+    .gallery-list {
+      display: grid;
+      gap: 15px;
+      margin-block-start: 40px;
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (min-width: 768px) {
+      .gallery-list {
+        grid-template-columns: repeat(4, 1fr);
+        grid-auto-rows: 250px;
+        gap: 20px;
+      }
+    }
+
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--radius-24);
+    }
+
+    /* Bento Box Spans for Desktop */
+    @media (min-width: 768px) {
+      .gallery-item:nth-child(1) { grid-column: span 2; grid-row: span 2; }
+      .gallery-item:nth-child(2) { grid-column: span 2; }
+      .gallery-item:nth-child(6) { grid-column: span 2; grid-row: span 2; }
+    }
+    
+    .gallery-card {
+      width: 100%;
+      height: 100%;
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: var(--transition-2);
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.05);
+    }
+
+    .gallery-item::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-color: var(--black-alpha-30);
+      opacity: 0;
+      transition: var(--transition-2);
+      pointer-events: none;
+    }
+
+    .gallery-item:hover::after {
+      opacity: 1;
+    }
+  </style>
+</head>
+
+<body id="top">
+
+  <div class="preload" data-preaload>
+    <div class="circle"></div>
+    <p class="text">LUCO</p>
+  </div>
+
+  <div class="topbar">
+    <div class="container">
+      <address class="topbar-item">
+        <div class="icon"><ion-icon name="location-outline" aria-hidden="true"></ion-icon></div>
+        <span class="span">Hoca Paşa, Ebussuud Cd. No:21, 34112 Fatih/İstanbul</span>
+      </address>
+      <div class="separator"></div>
+      <div class="topbar-item item-2">
+        <div class="icon"><ion-icon name="time-outline" aria-hidden="true"></ion-icon></div>
+        <span class="span">Her Gün : 10:00 - 01:30</span>
+      </div>
+      <a href="tel:+905380178474" class="topbar-item link">
+        <div class="icon"><ion-icon name="call-outline" aria-hidden="true"></ion-icon></div>
+        <span class="span">+90 538 017 84 74</span>
+      </a>
+      <div class="separator"></div>
+      <a href="mailto:restaurantlucoroof@gmail.com" class="topbar-item link">
+        <div class="icon"><ion-icon name="mail-outline" aria-hidden="true"></ion-icon></div>
+        <span class="span">restaurantlucoroof@gmail.com</span>
+      </a>
+    </div>
+  </div>
+
+  <header class="header" data-header>
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="./assets/images/logo.svg" width="160" height="50" alt="LUCO - Ana Sayfa">
+      </a>
+      <nav class="navbar" data-navbar>
+        <button class="close-btn" aria-label="menüyü kapat" data-nav-toggler>
+          <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+        </button>
+        <a href="index.html" class="logo">
+          <img src="./assets/images/logo.svg" width="160" height="50" alt="LUCO - Ana Sayfa">
+        </a>
+        <ul class="navbar-list">
+          <li class="navbar-item">
+            <a href="index.html" class="navbar-link hover-underline">
+              <div class="separator"></div>
+              <span class="span" data-i18n="nav_home">Ana Sayfa</span>
+            </a>
+          </li>
+          <li class="navbar-item">
+            <a href="menu.html" class="navbar-link hover-underline">
+              <div class="separator"></div>
+              <span class="span" data-i18n="nav_menu">Menü</span>
+            </a>
+          </li>
+          <li class="navbar-item">
+            <a href="index.html#about" class="navbar-link hover-underline">
+              <div class="separator"></div>
+              <span class="span" data-i18n="nav_about">Hakkımızda</span>
+            </a>
+          </li>
+          <li class="navbar-item">
+            <a href="gallery.html" class="navbar-link hover-underline active">
+              <div class="separator"></div>
+              <span class="span" data-i18n="nav_chefs">Galeri</span>
+            </a>
+          </li>
+          <li class="navbar-item">
+            <a href="#" class="navbar-link hover-underline">
+              <div class="separator"></div>
+              <span class="span" data-i18n="nav_contact">İletişim</span>
+            </a>
+          </li>
+        </ul>
+        <div class="text-center">
+          <p class="headline-1 navbar-title">Bizi Ziyaret Edin</p>
+          <address class="body-4">Hoca Paşa, Ebussuud Cd. No:21, 34112 Fatih/İstanbul</address>
+          <p class="body-4 navbar-text">Açılış: 10:00 - 01:30</p>
+          <a href="mailto:restaurantlucoroof@gmail.com" class="body-4 sidebar-link">restaurantlucoroof@gmail.com</a>
+          <div class="separator"></div>
+          <p class="contact-label">Rezervasyon Talebi</p>
+          <a href="tel:+905380178474" class="body-1 contact-number hover-underline">+90 538 017 84 74</a>
+        </div>
+      </nav>
+      <div class="lang-wrapper">
+        <button class="lang-btn" data-lang-btn>
+          <ion-icon name="globe-outline" aria-hidden="true"></ion-icon>
+          <span class="span" data-lang-current>TR</span>
+          <ion-icon name="chevron-down-outline" aria-hidden="true"></ion-icon>
+        </button>
+
+        <ul class="lang-list" data-lang-list>
+          <li>
+            <a href="#" class="lang-item active" data-lang-link="tr">Türkçe</a>
+          </li>
+          <li>
+            <a href="#" class="lang-item" data-lang-link="en">English</a>
+          </li>
+        </ul>
+      </div>
+      <button class="nav-open-btn" aria-label="menüyü aç" data-nav-toggler>
+        <span class="line line-1"></span>
+        <span class="line line-2"></span>
+        <span class="line line-3"></span>
+      </button>
+      <div class="overlay" data-nav-toggler data-overlay></div>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <section class="section gallery" aria-label="gallery-label" id="gallery">
+        <div class="container">
+          <p class="section-subtitle text-center label-2" data-i18n="gallery_subtitle">Fotoğraflarımız</p>
+          <h2 class="headline-1 section-title text-center" data-i18n="gallery_title">Restoranımızdan Kareler</h2>
+
+          <ul class="gallery-list">
+            <li class="gallery-item"><div class="gallery-card"><img src="./gallery-images/1.webp" alt="Gallery Image 1" loading="lazy"></div></li>
+            <li class="gallery-item"><div class="gallery-card"><img src="./gallery-images/2.webp" alt="Gallery Image 2" loading="lazy"></div></li>
+            <li class="gallery-item"><div class="gallery-card"><img src="./gallery-images/3.webp" alt="Gallery Image 3" loading="lazy"></div></li>
+            <li class="gallery-item"><div class="gallery-card"><img src="./gallery-images/5.webp" alt="Gallery Image 5" loading="lazy"></div></li>
+            <li class="gallery-item"><div class="gallery-card"><img src="./gallery-images/6.webp" alt="Gallery Image 6" loading="lazy"></div></li>
+            <li class="gallery-item"><div class="gallery-card"><img src="./gallery-images/7.webp" alt="Gallery Image 7" loading="lazy"></div></li>
+            <li class="gallery-item"><div class="gallery-card"><img src="./gallery-images/8.webp" alt="Gallery Image 8" loading="lazy"></div></li>
+            <li class="gallery-item"><div class="gallery-card"><img src="./gallery-images/9.webp" alt="Gallery Image 9" loading="lazy"></div></li>
+            <li class="gallery-item"><div class="gallery-card"><img src="./gallery-images/10.webp" alt="Gallery Image 10" loading="lazy"></div></li>
+          </ul>
+
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="footer section has-bg-image text-center" style="background-image: url('./assets/images/footer-bg.jpg')">
+    <div class="container">
+      <div class="footer-top grid-list">
+        <div class="footer-brand has-before has-after">
+          <a href="index.html" class="logo">
+            <img src="./assets/images/logo.svg" width="160" height="50" loading="lazy" alt="LUCO">
+          </a>
+          <address class="body-4">Hoca Paşa, Ebussuud Cd. No:21, 34112 Fatih/İstanbul</address>
+          <a href="mailto:restaurantlucoroof@gmail.com" class="body-4 contact-link">restaurantlucoroof@gmail.com</a>
+          <a href="tel:+905380178474" class="body-4 contact-link"><span data-i18n="contact_reservation_label">Rezervasyon Talebi</span> : +90 538 017 84 74</a>
+          <p class="body-4" data-i18n="footer_hours">Açılış : 10:00 - 01:30</p>
+          <div class="wrapper">
+            <div class="separator"></div>
+            <div class="separator"></div>
+            <div class="separator"></div>
+          </div>
+          <p class="title-1" data-i18n="footer_newsletter_title">Haberler ve Teklifler Alın</p>
+          <p class="label-1" data-i18n="footer_newsletter_text">Bize abone olun ve <span class="span">%25 İndirim kazanın.</span></p>
+          <form action="" class="input-wrapper">
+            <div class="icon-wrapper">
+              <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
+              <input type="email" name="email_address" placeholder="E-posta adresiniz" autocomplete="off" class="input-field">
+            </div>
+            <button type="submit" class="btn btn-secondary">
+              <span class="text text-1" data-i18n="footer_subscribe">Abone Ol</span>
+              <span class="text text-2" aria-hidden="true" data-i18n="footer_subscribe">Abone Ol</span>
+            </button>
+          </form>
+        </div>
+        <ul class="footer-list">
+          <li><a href="index.html" class="label-2 footer-link hover-underline" data-i18n="footer_home">Ana Sayfa</a></li>
+          <li><a href="menu.html" class="label-2 footer-link hover-underline" data-i18n="footer_menus">Menü</a></li>
+          <li><a href="index.html#about" class="label-2 footer-link hover-underline" data-i18n="footer_about">Hakkımızda</a></li>
+          <li><a href="gallery.html" class="label-2 footer-link hover-underline" data-i18n="footer_chefs">Galeri</a></li>
+          <li><a href="#" class="label-2 footer-link hover-underline" data-i18n="footer_contact">İletişim</a></li>
+        </ul>
+        <ul class="footer-list">
+          <li><a href="#" class="label-2 footer-link hover-underline">Facebook</a></li>
+          <li><a href="#" class="label-2 footer-link hover-underline">Instagram</a></li>
+          <li><a href="#" class="label-2 footer-link hover-underline">Twitter</a></li>
+          <li><a href="#" class="label-2 footer-link hover-underline">Youtube</a></li>
+          <li><a href="#" class="label-2 footer-link hover-underline">Google Map</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#top" class="back-top-btn active" aria-label="başa dön" data-back-top-btn>
+    <ion-icon name="chevron-up" aria-hidden="true"></ion-icon>
+  </a>
+
+  <script src="./assets/js/script.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>

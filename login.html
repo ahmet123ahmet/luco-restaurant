@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yönetici Girişi | LUCO</title>
+  
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Forum&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --gold-crayola: hsl(38, 61%, 73%);
+      --smoky-black-1: hsla(40, 12%, 5%, 1);
+      --smoky-black-2: hsla(30, 8%, 5%, 1);
+      --white: hsla(0, 0%, 100%, 1);
+      --fontFamily-forum: 'Forum', cursive;
+      --fontFamily-dm-sans: 'DM Sans', sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: var(--smoky-black-1);
+      background-image: url('./assets/images/hero-slider-1.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--fontFamily-dm-sans);
+      color: var(--white);
+      overflow: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.85);
+      z-index: 0;
+    }
+
+    .login-card {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 400px;
+      padding: 40px;
+      background: rgba(20, 20, 20, 0.8);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+      text-align: center;
+    }
+
+    .logo {
+      margin-bottom: 30px;
+      font-family: var(--fontFamily-forum);
+      font-size: 3rem;
+      color: var(--gold-crayola);
+      letter-spacing: 5px;
+    }
+
+    .login-title {
+      font-family: var(--fontFamily-forum);
+      font-size: 2.2rem;
+      margin-bottom: 30px;
+      letter-spacing: 2px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+      text-align: left;
+    }
+
+    .label {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--gold-crayola);
+      font-size: 1.2rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .input-field {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 12px 15px;
+      color: white;
+      font-size: 1.6rem;
+      border-radius: 4px;
+      transition: 0.3s;
+    }
+
+    .input-field:focus {
+      border-color: var(--gold-crayola);
+      outline: none;
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .btn-login {
+      width: 100%;
+      background: var(--gold-crayola);
+      color: var(--smoky-black-1);
+      border: none;
+      padding: 15px;
+      font-size: 1.4rem;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: 0.3s;
+      border-radius: 4px;
+    }
+
+    .btn-login:hover {
+      background: white;
+      transform: translateY(-2px);
+    }
+
+    .error-msg {
+      color: #ff4d4d;
+      margin-top: 15px;
+      font-size: 1.4rem;
+      display: none;
+    }
+
+    .loading-spinner {
+      display: none;
+      margin: 10px auto;
+      width: 30px;
+      height: 30px;
+      border: 3px solid rgba(255,255,255,.3);
+      border-radius: 50%;
+      border-top-color: var(--gold-crayola);
+      animation: spin 1s ease-in-out infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-card">
+    <div class="logo">LUCO</div>
+    <h1 class="login-title">Yönetici Paneli</h1>
+
+    <form id="login-form">
+      <div class="form-group">
+        <label class="label">Kullanıcı Adı</label>
+        <input type="text" id="username" class="input-field" required>
+      </div>
+
+      <div class="form-group">
+        <label class="label">Şifre</label>
+        <input type="password" id="password" class="input-field" required>
+      </div>
+
+      <div id="error-msg" class="error-msg">Hatalı kullanıcı adı veya şifre!</div>
+      <div id="loader" class="loading-spinner"></div>
+
+      <button type="submit" class="btn-login">Giriş Yap</button>
+    </form>
+  </div>
+
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-database-compat.js"></script>
+
+  <script>
+    const firebaseConfig = {
+      apiKey: "AIzaSyDdqEazqPS_gPFZsljP3WDm98MWHOPg_w8",
+      authDomain: "lucorestaurant-386e4.firebaseapp.com",
+      databaseURL: "https://lucorestaurant-386e4-default-rtdb.firebaseio.com",
+      projectId: "lucorestaurant-386e4",
+      storageBucket: "lucorestaurant-386e4.firebasestorage.app",
+      messagingSenderId: "758762803028",
+      appId: "1:758762803028:web:99c847f069ccbd601542c1",
+      measurementId: "G-B8JZ14880T"
+    };
+
+    firebase.initializeApp(firebaseConfig);
+    const database = firebase.database();
+
+    const loginForm = document.getElementById('login-form');
+    const errorMsg = document.getElementById('error-msg');
+    const loader = document.getElementById('loader');
+
+    // İlk kurulum: Eğer veritabanında hiç kullanıcı yoksa ahmet/ahmet123'ü ekle
+    async function seedUser() {
+      const snapshot = await database.ref('users').once('value');
+      if (!snapshot.exists()) {
+        await database.ref('users/ahmet').set({
+          password: 'ahmet123',
+          role: 'admin'
+        });
+        console.log("İlk kullanıcı oluşturuldu.");
+      }
+    }
+    seedUser();
+
+    loginForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      
+      const user = document.getElementById('username').value;
+      const pass = document.getElementById('password').value;
+
+      errorMsg.style.display = 'none';
+      loader.style.display = 'block';
+
+      try {
+        const snapshot = await database.ref('users/' + user).once('value');
+        const userData = snapshot.val();
+
+        if (userData && userData.password === pass) {
+          // Giriş Başarılı
+          sessionStorage.setItem('luco_admin_logged_in', 'true');
+          sessionStorage.setItem('luco_admin_user', user);
+          window.location.href = 'admin.html';
+        } else {
+          // Hatalı Giriş
+          errorMsg.style.display = 'block';
+          loader.style.display = 'none';
+        }
+      } catch (err) {
+        console.error(err);
+        alert("Bağlantı hatası!");
+        loader.style.display = 'none';
+      }
+    });
+  </script>
+</body>
+</html>

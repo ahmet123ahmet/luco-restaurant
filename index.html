@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- 
+    - primary meta tags
+  -->
+  <title>LUCO - Harika ve Lezzetli Yemekler</title>
+  <meta name="title" content="LUCO - Harika ve Lezzetli Yemekler">
+
+  <!-- 
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+
+  <!-- 
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Forum&display=swap" rel="stylesheet">
+
+  <!-- 
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!-- 
+    - preload images
+  -->
+  <link rel="preload" as="image" href="./assets/images/hero-slider-1.jpg">
+  <link rel="preload" as="image" href="./assets/images/hero-slider-2.jpg">
+  <link rel="preload" as="image" href="./assets/images/hero-slider-3.jpg">
+
+</head>
+
+<body id="top">
+
+  <!-- 
+    - #PRELOADER
+  -->
+
+  <div class="preload" data-preaload>
+    <div class="circle"></div>
+    <p class="text">LUCO</p>
+  </div>
+
+
+
+
+
+  <!-- 
+    - #TOP BAR
+  -->
+
+  <div class="topbar">
+    <div class="container">
+
+      <address class="topbar-item">
+        <div class="icon">
+          <ion-icon name="location-outline" aria-hidden="true"></ion-icon>
+        </div>
+
+        <span class="span" data-i18n="topbar_address">
+          Hoca Paşa, Ebussuud Cd. No:21, 34112 Fatih/İstanbul
+        </span>
+      </address>
+
+      <div class="separator"></div>
+
+      <div class="topbar-item item-2">
+        <div class="icon">
+          <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
+        </div>
+
+        <span class="span" data-i18n="topbar_hours">Her Gün : 10:00 - 01:30</span>
+      </div>
+
+      <a href="tel:+11234567890" class="topbar-item link">
+        <div class="icon">
+          <ion-icon name="call-outline" aria-hidden="true"></ion-icon>
+        </div>
+
+        <span class="span">+90 538 017 84 74</span>
+      </a>
+
+      <div class="separator"></div>
+
+      <a href="mailto:restaurantlucoroof@gmail.com" class="topbar-item link">
+        <div class="icon">
+          <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
+        </div>
+
+        <span class="span">restaurantlucoroof@gmail.com</span>
+      </a>
+
+    </div>
+  </div>
+
+
+
+
+
+  <!-- 
+    - #HEADER
+  -->
+
+  <header class="header" data-header>
+    <div class="container">
+
+      <a href="#" class="logo">
+        <img src="./assets/images/logo.svg" width="160" height="50" alt="LUCO - Ana Sayfa">
+      </a>
+
+      <nav class="navbar" data-navbar>
+
+        <button class="close-btn" aria-label="menüyü kapat" data-nav-toggler>
+          <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+        </button>
+
+        <a href="#" class="logo">
+          <img src="./assets/images/logo.svg" width="160" height="50" alt="LUCO - Ana Sayfa">
+        </a>
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <a href="#home" class="navbar-link hover-underline active">
+              <div class="separator"></div>
+
+              <span class="span" data-i18n="nav_home">Ana Sayfa</span>
+            </a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="menu.html" class="navbar-link hover-underline">
+              <div class="separator"></div>
+
+              <span class="span" data-i18n="nav_menu">Menü</span>
+            </a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#about" class="navbar-link hover-underline">
+              <div class="separator"></div>
+
+              <span class="span" data-i18n="nav_about">Hakkımızda</span>
+            </a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="gallery.html" class="navbar-link hover-underline">
+              <div class="separator"></div>
+              <span class="span" data-i18n="nav_chefs">Galeri</span>
+            </a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#" class="navbar-link hover-underline">
+              <div class="separator"></div>
+
+              <span class="span" data-i18n="nav_contact">İletişim</span>
+            </a>
+          </li>
+
+        </ul>
+
+        <div class="text-center">
+          <p class="headline-1 navbar-title" data-i18n="sidebar_visit">Bizi Ziyaret Edin</p>
+
+          <address class="body-4">
+            Hoca Paşa, Ebussuud Cd. No:21, 34112 Fatih/İstanbul<br>
+
+          </address>
+
+          <p class="body-4 navbar-text" data-i18n="sidebar_hours">Açılış: 10:00 - 01:30</p>
+
+          <a href="mailto:restaurantlucoroof@gmail.com" class="body-4 sidebar-link">restaurantlucoroof@gmail.com</a>
+
+          <div class="separator"></div>
+
+          <p class="contact-label" data-i18n="sidebar_reservation_label">Rezervasyon Talebi</p>
+
+          <a href="tel:+905380178474" class="body-1 contact-number hover-underline">
+            +90 538 017 84 74
+          </a>
+        </div>
+
+      </nav>
+      <!-- Language switcher (Turkish / English) -->
+      <div class="lang-wrapper">
+        <button class="lang-btn" data-lang-btn>
+          <ion-icon name="globe-outline" aria-hidden="true"></ion-icon>
+          <span class="span" data-lang-current>TR</span>
+          <ion-icon name="chevron-down-outline" aria-hidden="true"></ion-icon>
+        </button>
+
+        <ul class="lang-list" data-lang-list>
+          <li>
+            <a href="#" class="lang-item active" data-lang-link="tr">Türkçe</a>
+          </li>
+          <li>
+            <a href="#" class="lang-item" data-lang-link="en">English</a>
+          </li>
+        </ul>
+      </div>
+
+      <button class="nav-open-btn" aria-label="menüyü aç" data-nav-toggler>
+        <span class="line line-1"></span>
+        <span class="line line-2"></span>
+        <span class="line line-3"></span>
+      </button>
+
+      <div class="overlay" data-nav-toggler data-overlay></div>
+
+    </div>
+  </header>
+
+
+
+
+
+  <main>
+    <article>
+
+      <!-- 
+        - #HERO
+      -->
+
+      <section class="hero text-center" aria-label="home" id="home">
+
+        <ul class="hero-slider" data-hero-slider>
+
+          <li class="slider-item active" data-hero-slider-item>
+
+            <div class="slider-bg">
+              <img src="./assets/images/hero-slider-1.jpg" width="1880" height="950" alt="" class="img-cover">
+            </div>
+
+            <p class="label-2 section-subtitle slider-reveal" data-i18n="hero_subtitle">Geleneksel & Hijyenik</p>
+
+            <h1 class="display-1 hero-title slider-reveal" data-i18n="hero_title">
+              Lezzetli yemeklerin <br>
+              aşkı için
+            </h1>
+
+            <p class="body-2 hero-text slider-reveal" data-i18n="hero_text">
+              Ailenizle gelin ve ağız sulandıran yemeklerin keyfini hissedin
+            </p>
+
+            <a href="menu.html" class="btn btn-primary slider-reveal">
+              <span class="text text-1" data-i18n="hero_btn">Menümüzü Görün</span>
+
+              <span class="text text-2" aria-hidden="true" data-i18n="hero_btn">Menümüzü Görün</span>
+            </a>
+
+          </li>
+
+          <li class="slider-item" data-hero-slider-item>
+
+            <div class="slider-bg">
+              <img src="./assets/images/hero-slider-2.jpg" width="1880" height="950" alt="" class="img-cover">
+            </div>
+
+            <p class="label-2 section-subtitle slider-reveal" data-i18n="hero2_subtitle">harika bir deneyim</p>
+
+            <h1 class="display-1 hero-title slider-reveal" data-i18n="hero2_title">
+              Mevsimlerden İlham Alan <br>
+              Lezzetler
+            </h1>
+
+            <p class="body-2 hero-text slider-reveal" data-i18n="hero_text">
+              Ailenizle gelin ve ağız sulandıran yemeklerin keyfini hissedin
+            </p>
+
+            <a href="#" class="btn btn-primary slider-reveal">
+              <span class="text text-1" data-i18n="hero_btn">Menümüzü Görün</span>
+
+              <span class="text text-2" aria-hidden="true" data-i18n="hero_btn">Menümüzü Görün</span>
+            </a>
+
+          </li>
+
+          <li class="slider-item" data-hero-slider-item>
+
+            <div class="slider-bg">
+              <img src="./assets/images/hero-slider-3.jpg" width="1880" height="950" alt="" class="img-cover">
+            </div>
+
+            <p class="label-2 section-subtitle slider-reveal" data-i18n="hero3_subtitle">harika & lezzetli</p>
+
+            <h1 class="display-1 hero-title slider-reveal" data-i18n="hero3_title">
+              Her lezzetin <br>
+              bir hikayesi vardır
+            </h1>
+
+            <p class="body-2 hero-text slider-reveal" data-i18n="hero_text">
+              Ailenizle gelin ve ağız sulandıran yemeklerin keyfini hissedin
+            </p>
+
+            <a href="#" class="btn btn-primary slider-reveal">
+              <span class="text text-1" data-i18n="hero_btn">Menümüzü Görün</span>
+
+              <span class="text text-2" aria-hidden="true" data-i18n="hero_btn">Menümüzü Görün</span>
+            </a>
+
+          </li>
+
+        </ul>
+
+        <button class="slider-btn prev" aria-label="slide to previous" data-prev-btn>
+          <ion-icon name="chevron-back"></ion-icon>
+        </button>
+
+        <button class="slider-btn next" aria-label="slide to next" data-next-btn>
+          <ion-icon name="chevron-forward"></ion-icon>
+        </button>
+
+        <a href="#" class="hero-btn has-after">
+          <img src="./assets/images/hero-icon.png" width="48" height="48" alt="rezervasyon ikonu">
+
+          <span class="label-2 text-center span" data-i18n="hero_table_btn">Masa Ayırtın</span>
+        </a>
+
+      </section>
+
+
+
+
+
+      <!-- 
+        - #SERVICE
+      -->
+
+      <section class="section service bg-black-10 text-center" aria-label="service">
+        <div class="container">
+
+          <p class="section-subtitle label-2" data-i18n="service_subtitle">Asil Lezzetler</p>
+
+          <h2 class="headline-1 section-title" data-i18n="service_title">En İyisini Sunuyoruz</h2>
+
+          <p class="section-text" data-i18n="service_text">
+            Müşterilerimize her zaman en taze ve en lezzetli ürünleri sunmak için çalışıyoruz. Şeflerimizin özenle
+            hazırladığı menülerimizle tanışın.
+          </p>
+
+          <ul class="grid-list">
+
+            <li>
+              <div class="service-card">
+
+                <a href="menu.html" class="has-before hover:shine">
+                  <figure class="card-banner img-holder" style="--width: 285; --height: 336;">
+                    <img src="./assets/images/service-1.jpg" width="285" height="336" loading="lazy" alt="Kahvaltı"
+                      class="img-cover">
+                  </figure>
+                </a>
+
+                <div class="card-content">
+
+                  <h3 class="title-4 card-title">
+                    <a href="menu.html" data-i18n="service_card1">Kahvaltı</a>
+                  </h3>
+
+                  <a href="menu.html" class="btn-text hover-underline label-2" data-i18n="service_view">Menüyü Gör</a>
+
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="service-card">
+
+                <a href="menu.html" class="has-before hover:shine">
+                  <figure class="card-banner img-holder" style="--width: 285; --height: 336;">
+                    <img src="./assets/images/service-2.jpg" width="285" height="336" loading="lazy" alt="Ara Sıcaklar"
+                      class="img-cover">
+                  </figure>
+                </a>
+
+                <div class="card-content">
+
+                  <h3 class="title-4 card-title">
+                    <a href="menu.html" data-i18n="service_card2">Ara Sıcaklar</a>
+                  </h3>
+
+                  <a href="menu.html" class="btn-text hover-underline label-2" data-i18n="service_view">Menüyü Gör</a>
+
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="service-card">
+
+                <a href="menu.html" class="has-before hover:shine">
+                  <figure class="card-banner img-holder" style="--width: 285; --height: 336;">
+                    <img src="./assets/images/service-3.jpg" width="285" height="336" loading="lazy" alt="İçecekler"
+                      class="img-cover">
+                  </figure>
+                </a>
+
+                <div class="card-content">
+
+                  <h3 class="title-4 card-title">
+                    <a href="menu.html" data-i18n="service_card3">İçecekler</a>
+                  </h3>
+
+                  <a href="menu.html" class="btn-text hover-underline label-2" data-i18n="service_view">Menüyü Gör</a>
+
+                </div>
+
+              </div>
+            </li>
+
+          </ul>
+
+          <img src="./assets/images/shape-1.png" width="246" height="412" loading="lazy" alt="shape"
+            class="shape shape-1 move-anim">
+          <img src="./assets/images/shape-2.png" width="343" height="345" loading="lazy" alt="shape"
+            class="shape shape-2 move-anim">
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #ABOUT
+      -->
+
+      <section class="section about text-center" aria-labelledby="about-label" id="about">
+        <div class="container">
+
+          <div class="about-content">
+
+            <p class="label-2 section-subtitle" id="about-label" data-i18n="about_subtitle">Hikayemiz</p>
+
+            <h2 class="headline-1 section-title" data-i18n="about_title">Her Lezzet Bir Hikaye Anlatır</h2>
+
+            <p class="section-text" data-i18n="about_text">
+              LUCO olarak, yemeklerimizin her birinin arkasında bir hikaye olduğuna inanıyoruz. Geleneksel tarifleri
+              modern dokunuşlarla birleştirerek sizlere eşsiz bir deneyim sunuyoruz.
+            </p>
+
+            <div class="contact-label" data-i18n="about_reserve_label">Arayarak Rezervasyon Yapın</div>
+
+            <a href="tel:+905380178474" class="body-1 contact-number hover-underline">+90 538 017 84 74</a>
+
+            <a href="#" class="btn btn-primary">
+              <span class="text text-1" data-i18n="about_more">Daha Fazlası</span>
+
+              <span class="text text-2" aria-hidden="true" data-i18n="about_more">Daha Fazlası</span>
+            </a>
+
+          </div>
+
+          <figure class="about-banner">
+
+            <img src="./assets/images/about-banner.jpg" width="570" height="570" loading="lazy" alt="about banner"
+              class="w-100" data-parallax-item data-parallax-speed="1">
+
+            <div class="abs-img abs-img-1 has-before" data-parallax-item data-parallax-speed="1.75">
+              <img src="./assets/images/about-abs-image.jpg" width="285" height="285" loading="lazy" alt=""
+                class="w-100">
+            </div>
+
+            <div class="abs-img abs-img-2 has-before">
+              <img src="./assets/images/badge-2.png" width="133" height="134" loading="lazy" alt="">
+            </div>
+
+          </figure>
+
+          <img src="./assets/images/shape-3.png" width="197" height="194" loading="lazy" alt="" class="shape">
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #SPECIAL DISH
+      -->
+
+      <section class="special-dish text-center" aria-labelledby="dish-label">
+
+        <div class="special-dish-banner">
+          <img src="./assets/images/special-dish-banner.jpg" width="940" height="900" loading="lazy" alt="special dish"
+            class="img-cover">
+        </div>
+
+        <div class="special-dish-content bg-black-10">
+          <div class="container">
+
+            <img src="./assets/images/badge-1.png" width="28" height="41" loading="lazy" alt="badge" class="abs-img">
+
+            <p class="section-subtitle label-2" data-i18n="dish_subtitle">Özel Yemek</p>
+
+            <h2 class="headline-1 section-title" data-i18n="dish_title">Istakozlu Tortellini</h2>
+
+            <p class="section-text" data-i18n="dish_text">
+              Şefimizin özel tarifi ile hazırlanan, taze ıstakoz ve özel soslar eşliğinde sunulan bu lezzeti mutlaka
+              denemelisiniz.
+            </p>
+
+            <div class="wrapper">
+              <del class="del body-3">400.00₺</del>
+
+              <span class="span body-1">200.00₺</span>
+            </div>
+
+            <a href="menu.html" class="btn btn-primary">
+              <span class="text text-1" data-i18n="dish_view">Tüm Menüyü Gör</span>
+
+              <span class="text text-2" aria-hidden="true" data-i18n="dish_view">Tüm Menüyü Gör</span>
+            </a>
+
+          </div>
+        </div>
+
+        <img src="./assets/images/shape-4.png" width="179" height="359" loading="lazy" alt="" class="shape shape-1">
+
+        <img src="./assets/images/shape-9.png" width="351" height="462" loading="lazy" alt="" class="shape shape-2">
+
+      </section>
+
+
+
+
+
+      <!-- 
+        - #MENU
+      -->
+
+      <section class="section menu" aria-label="menu-label" id="menu">
+        <div class="container">
+
+          <p class="section-subtitle text-center label-2" data-i18n="menu_section_subtitle">Özel Seçim</p>
+
+          <h2 class="headline-1 section-title text-center" data-i18n="menu_section_title">Lezzetli Menü</h2>
+
+          <ul class="grid-list">
+
+            <li>
+              <div class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-1.png" width="100" height="100" loading="lazy" alt="Greek Salad"
+                    class="img-cover">
+                </figure>
+
+                <div>
+
+                  <div class="title-wrapper">
+                    <h3 class="title-3">
+                      <a href="#" class="card-title" data-i18n="menu_card1_title">Yunan Salatası</a>
+                    </h3>
+
+                    <span class="badge label-1" data-i18n="menu_card1_badge">Mevsimlik</span>
+
+                    <span class="span title-2">250.50₺</span>
+                  </div>
+
+                  <p class="card-text label-1" data-i18n="menu_card1_text">
+                    Domates, yeşil dolmalık biber, dilimlenmiş salatalık, soğan, zeytin ve beyaz peynir.
+                  </p>
+
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-2.png" width="100" height="100" loading="lazy" alt="Lasagne"
+                    class="img-cover">
+                </figure>
+
+                <div>
+
+                  <div class="title-wrapper">
+                    <h3 class="title-3">
+                      <a href="#" class="card-title" data-i18n="menu_card2_title">Lazanya</a>
+                    </h3>
+
+                    <span class="span title-2">400.00₺</span>
+                  </div>
+
+                  <p class="card-text label-1" data-i18n="menu_card2_text">
+                    Sebzeler, peynirler, kıyma, domates sosu, çeşniler ve baharatlar.
+                  </p>
+
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-3.png" width="100" height="100" loading="lazy" alt="Butternut Pumpkin"
+                    class="img-cover">
+                </figure>
+
+                <div>
+
+                  <div class="title-wrapper">
+                    <h3 class="title-3">
+                      <a href="#" class="card-title" data-i18n="menu_card3_title">Bal Kabağı Çorbası</a>
+                    </h3>
+
+                    <span class="span title-2">100.00₺</span>
+                  </div>
+
+                  <p class="card-text label-1" data-i18n="menu_card3_text">
+                    Özel baharatlarla harmanlanmış taze bal kabağı çorbası.
+                  </p>
+
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-4.png" width="100" height="100" loading="lazy" alt="Tokusen Wagyu"
+                    class="img-cover">
+                </figure>
+
+                <div>
+
+                  <div class="title-wrapper">
+                    <h3 class="title-3">
+                      <a href="#" class="card-title" data-i18n="menu_card4_title">Tokusen Wagyu</a>
+                    </h3>
+
+                    <span class="badge label-1" data-i18n="menu_card4_badge">Yeni</span>
+
+                    <span class="span title-2">390.00₺</span>
+                  </div>
+
+                  <p class="card-text label-1" data-i18n="menu_card4_text">
+                    Sebzeler, peynirler, kıyma, domates sosu, çeşniler ve baharatlar.
+                  </p>
+
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-5.png" width="100" height="100" loading="lazy" alt="Olivas Rellenas"
+                    class="img-cover">
+                </figure>
+
+                <div>
+
+                  <div class="title-wrapper">
+                    <h3 class="title-3">
+                      <a href="#" class="card-title" data-i18n="menu_card5_title">Doldurulmuş Zeytin</a>
+                    </h3>
+
+                    <span class="span title-2">250.00₺</span>
+                  </div>
+
+                  <p class="card-text label-1" data-i18n="menu_card5_text">
+                    Yengeç eti, kırmızı soğan ile avokado, yengeç salatası dolgulu kırmızı ve yeşil dolmalık biber.
+                  </p>
+
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-6.png" width="100" height="100" loading="lazy" alt="Opu Fish"
+                    class="img-cover">
+                </figure>
+
+                <div>
+
+                  <div class="title-wrapper">
+                    <h3 class="title-3">
+                      <a href="#" class="card-title" data-i18n="menu_card6_title">Opu Balığı</a>
+                    </h3>
+
+                    <span class="span title-2">490.00₺</span>
+                  </div>
+
+                  <p class="card-text label-1" data-i18n="menu_card6_text">
+                    Sebzeler, peynirler, kıyma, domates sosu, çeşniler ve baharatlar.
+                  </p>
+
+                </div>
+
+              </div>
+            </li>
+
+          </ul>
+
+          <p class="menu-text text-center" data-i18n="menu_winter">
+            Kış aylarında her gün <span class="span">19:00</span> - <span class="span">21:00</span> saatleri arasında
+          </p>
+
+          <a href="menu.html" class="btn btn-primary">
+            <span class="text text-1" data-i18n="menu_view_all">Tüm Menüyü Gör</span>
+
+            <span class="text text-2" aria-hidden="true" data-i18n="menu_view_all">Tüm Menüyü Gör</span>
+          </a>
+
+          <img src="./assets/images/shape-5.png" width="921" height="1036" loading="lazy" alt="shape"
+            class="shape shape-2 move-anim">
+          <img src="./assets/images/shape-6.png" width="343" height="345" loading="lazy" alt="shape"
+            class="shape shape-3 move-anim">
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #TESTIMONIALS
+      -->
+
+      <section class="section testi text-center has-bg-image"
+        style="background-image: url('./assets/images/testimonial-bg.jpg')" aria-label="testimonials">
+        <div class="container">
+
+          <div class="quote">”</div>
+
+          <p class="headline-2 testi-text" data-i18n="testi_text">
+            Geçen geceki muhteşem akşam yemeği davetiniz için teşekkür etmek istedim. Yemekler olağanüstüydü.
+          </p>
+
+          <div class="wrapper">
+            <div class="separator"></div>
+            <div class="separator"></div>
+            <div class="separator"></div>
+          </div>
+
+          <div class="profile">
+            <img src="./assets/images/testi-avatar.jpg" width="100" height="100" loading="lazy" alt="Sam Jhonson"
+              class="img">
+
+            <p class="label-2 profile-name">Sam Jhonson</p>
+          </div>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #RESERVATION
+      -->
+
+      <section class="reservation">
+        <div class="container">
+
+          <div class="form reservation-form bg-black-10">
+
+            <form action="" class="form-left" id="res-form">
+
+              <h2 class="headline-1 text-center" data-i18n="reservation_title">Online Rezervasyon</h2>
+
+              <p class="form-text text-center" data-i18n="reservation_text">
+                Rezervasyon talebi <a href="tel:+905380178474" class="link">+90 538 017 84 74</a>
+                veya sipariş formunu doldurun
+              </p>
+
+              <div class="input-wrapper">
+                <input type="text" name="name" placeholder="Adınız" data-i18n-placeholder="placeholder_name"
+                  autocomplete="off" class="input-field">
+
+                <input type="tel" name="phone" placeholder="Telefon Numaranız" data-i18n-placeholder="placeholder_phone"
+                  autocomplete="off" class="input-field">
+              </div>
+
+              <div class="input-wrapper">
+
+                <div class="icon-wrapper">
+                  <ion-icon name="person-outline" aria-hidden="true"></ion-icon>
+
+                  <select name="person" class="input-field">
+                    <option value="1-person">1 Kişi</option>
+                    <option value="2-person">2 Kişi</option>
+                    <option value="3-person">3 Kişi</option>
+                    <option value="4-person">4 Kişi</option>
+                    <option value="5-person">5 Kişi</option>
+                    <option value="6-person">6 Kişi</option>
+                    <option value="7-person">7 Kişi</option>
+                  </select>
+
+                  <ion-icon name="chevron-down" aria-hidden="true"></ion-icon>
+                </div>
+
+                <div class="icon-wrapper">
+                  <ion-icon name="calendar-clear-outline" aria-hidden="true"></ion-icon>
+
+                  <input type="date" name="reservation-date" class="input-field">
+
+                  <ion-icon name="chevron-down" aria-hidden="true"></ion-icon>
+                </div>
+
+                <div class="icon-wrapper">
+                  <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
+
+                  <select name="time" class="input-field">
+                    <option value="08:00am">10 : 00 am</option>
+                    <option value="09:00am">09 : 00 am</option>
+                    <option value="010:00am">10 : 00 am</option>
+                    <option value="011:00am">11 : 00 am</option>
+                    <option value="012:00am">12 : 00 am</option>
+                    <option value="01:00pm">01 : 00 pm</option>
+                    <option value="02:00pm">02 : 00 pm</option>
+                    <option value="03:00pm">03 : 00 pm</option>
+                    <option value="04:00pm">04 : 00 pm</option>
+                    <option value="05:00pm">05 : 00 pm</option>
+                    <option value="06:00pm">06 : 00 pm</option>
+                    <option value="07:00pm">07 : 00 pm</option>
+                    <option value="08:00pm">08 : 00 pm</option>
+                    <option value="09:00pm">09 : 00 pm</option>
+                    <option value="10:00pm">10 : 00 pm</option>
+                  </select>
+
+                  <ion-icon name="chevron-down" aria-hidden="true"></ion-icon>
+                </div>
+
+              </div>
+
+              <textarea name="message" placeholder="Mesajınız" data-i18n-placeholder="placeholder_msg"
+                autocomplete="off" class="input-field"></textarea>
+
+              <button type="submit" class="btn btn-secondary">
+                <span class="text text-1" data-i18n="reservation_submit">Masa Ayırtın</span>
+
+                <span class="text text-2" aria-hidden="true" data-i18n="reservation_submit">Masa Ayırtın</span>
+              </button>
+
+            </form>
+
+            <div class="form-right text-center" style="background-image: url('./assets/images/form-pattern.png')">
+
+              <h2 class="headline-1 text-center" data-i18n="contact_title">Bize Ulaşın</h2>
+
+              <p class="contact-label" data-i18n="contact_reservation_label">Rezervasyon Talebi</p>
+
+              <a href="tel:+905380178474" class="body-1 contact-number hover-underline">+90 538 017 84 74</a>
+
+              <div class="separator"></div>
+
+              <p class="contact-label" data-i18n="contact_location_label">Konum</p>
+
+              <address class="body-4">
+                Hoca Paşa, Ebussuud Cd. No:21, <br>
+                34112 Fatih/İstanbul
+              </address>
+
+              <p class="contact-label" data-i18n="contact_lunch_label">Öğle Yemeği</p>
+
+              <p class="body-4" data-i18n="contact_hours">
+                Pazartesi - Pazar <br>
+                10.00 - 01.30
+              </p>
+
+              <p class="contact-label" data-i18n="contact_dinner_label">Akşam Yemeği</p>
+
+              <p class="body-4" data-i18n="contact_hours">
+                Pazartesi - Pazar <br>
+                10.00 - 01.30
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #FEATURES
+      -->
+
+      <section class="section features text-center" aria-label="features">
+        <div class="container">
+
+          <p class="section-subtitle label-2" data-i18n="features_subtitle">Neden Bizi Seçmelisiniz</p>
+
+          <h2 class="headline-1 section-title" data-i18n="features_title">Güçlü Yanlarımız</h2>
+
+          <ul class="grid-list">
+
+            <li class="feature-item">
+              <div class="feature-card">
+
+                <div class="card-icon">
+                  <img src="./assets/images/features-icon-1.png" width="100" height="80" loading="lazy" alt="icon">
+                </div>
+
+                <h3 class="title-2 card-title" data-i18n="feature1_title">Hijyenik Yemek</h3>
+
+                <p class="label-1 card-text" data-i18n="feature1_text">Tüm yemeklerimiz en yüksek hijyen standartlarında
+                  hazırlanır.</p>
+
+              </div>
+            </li>
+
+            <li class="feature-item">
+              <div class="feature-card">
+
+                <div class="card-icon">
+                  <img src="./assets/images/features-icon-2.png" width="100" height="80" loading="lazy" alt="icon">
+                </div>
+
+                <h3 class="title-2 card-title" data-i18n="feature2_title">Taze Ortam</h3>
+
+                <p class="label-1 card-text" data-i18n="feature2_text">Ferah ve modern iç mekanımızda keyifli vakit
+                  geçirin.</p>
+
+              </div>
+            </li>
+
+            <li class="feature-item">
+              <div class="feature-card">
+
+                <div class="card-icon">
+                  <img src="./assets/images/features-icon-3.png" width="100" height="80" loading="lazy" alt="icon">
+                </div>
+
+                <h3 class="title-2 card-title" data-i18n="feature3_title">Yetenekli Şefler</h3>
+
+                <p class="label-1 card-text" data-i18n="feature3_text">Alanında uzman şeflerimizin hazırladığı eşsiz
+                  lezzetler.</p>
+
+              </div>
+            </li>
+
+            <li class="feature-item">
+              <div class="feature-card">
+
+                <div class="card-icon">
+                  <img src="./assets/images/features-icon-4.png" width="100" height="80" loading="lazy" alt="icon">
+                </div>
+
+                <h3 class="title-2 card-title" data-i18n="feature4_title">Etkinlik & Parti</h3>
+
+                <p class="label-1 card-text" data-i18n="feature4_text">Özel günleriniz ve organizasyonlarınız için
+                  yanınızdayız.</p>
+
+              </div>
+            </li>
+
+          </ul>
+
+          <img src="./assets/images/shape-7.png" width="208" height="178" loading="lazy" alt="shape"
+            class="shape shape-1">
+
+          <img src="./assets/images/shape-8.png" width="120" height="115" loading="lazy" alt="shape"
+            class="shape shape-2">
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #EVENT
+      -->
+
+      <section class="section event bg-black-10" aria-label="event">
+        <div class="container">
+
+          <p class="section-subtitle label-2 text-center" data-i18n="events_subtitle">Güncel Haberler</p>
+
+          <h2 class="section-title headline-1 text-center" data-i18n="events_title">Gelecek Etkinlikler</h2>
+
+          <ul class="grid-list">
+
+            <li>
+              <div class="event-card has-before hover:shine">
+
+                <div class="card-banner img-holder" style="--width: 350; --height: 450;">
+                  <img src="./assets/images/event-1.jpg" width="350" height="450" loading="lazy"
+                    alt="Flavour so good you’ll try to eat with your eyes." class="img-cover">
+
+                  <time class="publish-date label-2" datetime="2022-09-15">15/09/2022</time>
+                </div>
+
+                <div class="card-content">
+                  <p class="card-subtitle label-2 text-center" data-i18n="event1_subtitle">Yemek, Lezzet</p>
+
+                  <h3 class="card-title title-2 text-center" data-i18n="event_title">
+                    Gözlerinizle yemek isteyeceğiniz kadar iyi lezzetler.
+                  </h3>
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="event-card has-before hover:shine">
+
+                <div class="card-banner img-holder" style="--width: 350; --height: 450;">
+                  <img src="./assets/images/event-2.jpg" width="350" height="450" loading="lazy"
+                    alt="Flavour so good you’ll try to eat with your eyes." class="img-cover">
+
+                  <time class="publish-date label-2" datetime="2022-09-08">08/09/2022</time>
+                </div>
+
+                <div class="card-content">
+                  <p class="card-subtitle label-2 text-center" data-i18n="event2_subtitle">Sağlıklı Yemek</p>
+
+                  <h3 class="card-title title-2 text-center" data-i18n="event_title">
+                    Gözlerinizle yemek isteyeceğiniz kadar iyi lezzetler.
+                  </h3>
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="event-card has-before hover:shine">
+
+                <div class="card-banner img-holder" style="--width: 350; --height: 450;">
+                  <img src="./assets/images/event-3.jpg" width="350" height="450" loading="lazy"
+                    alt="Flavour so good you’ll try to eat with your eyes." class="img-cover">
+
+                  <time class="publish-date label-2" datetime="2022-09-03">03/09/2022</time>
+                </div>
+
+                <div class="card-content">
+                  <p class="card-subtitle label-2 text-center" data-i18n="event3_subtitle">Tarifler</p>
+
+                  <h3 class="card-title title-2 text-center" data-i18n="event_title">
+                    Gözlerinizle yemek isteyeceğiniz kadar iyi lezzetler.
+                  </h3>
+                </div>
+
+              </div>
+            </li>
+
+          </ul>
+
+          <a href="#" class="btn btn-primary">
+            <span class="text text-1" data-i18n="events_blog_btn">Blogumuzu Görün</span>
+
+            <span class="text text-2" aria-hidden="true" data-i18n="events_blog_btn">Blogumuzu Görün</span>
+          </a>
+
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+
+
+
+
+  <!-- 
+    - #FOOTER
+  -->
+
+  <footer class="footer section has-bg-image text-center"
+    style="background-image: url('./assets/images/footer-bg.jpg')">
+    <div class="container">
+
+      <div class="footer-top grid-list">
+
+        <div class="footer-brand has-before has-after">
+
+          <a href="#" class="logo">
+            <img src="./assets/images/logo.svg" width="160" height="50" loading="lazy" alt="grilli home">
+          </a>
+
+          <address class="body-4">
+            Hoca Paşa, Ebussuud Cd. No:21, 34112 Fatih/İstanbul
+          </address>
+
+          <a href="mailto:restaurantlucoroof@gmail.com" class="body-4 contact-link">restaurantlucoroof@gmail.com</a>
+
+          <a href="tel:+905380178474" class="body-4 contact-link"><span
+              data-i18n="contact_reservation_label">Rezervasyon Talebi</span> : +90 538 017 84 74</a>
+
+          <p class="body-4" data-i18n="footer_hours">
+            Açılış : 10:00 - 01:30
+          </p>
+
+          <div class="wrapper">
+            <div class="separator"></div>
+            <div class="separator"></div>
+            <div class="separator"></div>
+          </div>
+
+          <p class="title-1" data-i18n="footer_newsletter_title">Haberler ve Teklifler Alın</p>
+
+          <p class="label-1" data-i18n="footer_newsletter_text">
+            Bize abone olun ve <span class="span">%25 İndirim kazanın.</span>
+          </p>
+
+          <form action="" class="input-wrapper">
+            <div class="icon-wrapper">
+              <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
+
+              <input type="email" name="email_address" placeholder="E-posta adresiniz"
+                data-i18n-placeholder="placeholder_email" autocomplete="off" class="input-field">
+            </div>
+
+            <button type="submit" class="btn btn-secondary">
+              <span class="text text-1" data-i18n="footer_subscribe">Abone Ol</span>
+
+              <span class="text text-2" aria-hidden="true" data-i18n="footer_subscribe">Abone Ol</span>
+            </button>
+          </form>
+
+        </div>
+
+        <ul class="footer-list">
+
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline" data-i18n="footer_home">Ana Sayfa</a>
+          </li>
+
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline" data-i18n="footer_menus">Menüler</a>
+          </li>
+
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline" data-i18n="footer_about">Hakkımızda</a>
+          </li>
+
+          <li>
+            <a href="gallery.html" class="label-2 footer-link hover-underline" data-i18n="footer_chefs">Galeri</a>
+          </li>
+
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline" data-i18n="footer_contact">İletişim</a>
+          </li>
+
+        </ul>
+
+        <ul class="footer-list">
+
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline">Facebook</a>
+          </li>
+
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline">Instagram</a>
+          </li>
+
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline">Twitter</a>
+          </li>
+
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline">Youtube</a>
+          </li>
+
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline">Google Map</a>
+          </li>
+
+        </ul>
+
+      </div>
+    </div>
+  </footer>
+
+
+
+
+
+  <!-- 
+    - #BACK TO TOP
+  -->
+
+  <a href="#top" class="back-top-btn active" aria-label="başa dön" data-back-top-btn>
+    <ion-icon name="chevron-up" aria-hidden="true"></ion-icon>
+  </a>
+
+
+
+
+
+  <!-- 
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!-- 
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>

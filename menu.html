@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>LUCO - Menü</title>
+  <meta name="title" content="LUCO - Menü">
+  <meta name="description" content="LUCO Restoran Menüsü - Lezzetli Çorbalar, Mezeler, Kebaplar ve daha fazlası.">
+
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Forum&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <style>
+    .menu-category {
+      margin-block-end: 60px;
+    }
+
+    .menu-category:last-child {
+      margin-block-end: 0;
+    }
+
+    .category-title {
+      margin-block-end: 40px;
+    }
+
+    /* Resim placeholder ortalama */
+    .menu-card .card-banner {
+      background-color: var(--eerie-black-4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white-alpha-20);
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .menu-card .card-banner span {
+      text-align: center;
+      display: block;
+      padding: 4px;
+    }
+
+    /* Kart içeriği ve uzun isimler için ortalama */
+    .menu-card {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .menu-card>div {
+      flex: 1;
+    }
+
+    .menu-card .title-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .menu-card .card-title {
+      white-space: normal;
+      word-break: break-word;
+      line-height: 1.4;
+    }
+
+    .menu-card .title-3 {
+      flex: 1;
+      min-width: 120px;
+    }
+  </style>
+</head>
+
+<body id="top">
+
+  <div class="preload" data-preaload>
+    <div class="circle"></div>
+    <p class="text">LUCO</p>
+  </div>
+
+  <div class="topbar">
+    <div class="container">
+      <address class="topbar-item">
+        <div class="icon"><ion-icon name="location-outline" aria-hidden="true"></ion-icon></div>
+        <span class="span">Hoca Paşa, Ebussuud Cd. No:21, 34112 Fatih/İstanbul</span>
+      </address>
+      <div class="separator"></div>
+      <div class="topbar-item item-2">
+        <div class="icon"><ion-icon name="time-outline" aria-hidden="true"></ion-icon></div>
+        <span class="span">Her Gün : 10:00 - 01:30</span>
+      </div>
+      <a href="tel:+905380178474" class="topbar-item link">
+        <div class="icon"><ion-icon name="call-outline" aria-hidden="true"></ion-icon></div>
+        <span class="span">+90 538 017 84 74</span>
+      </a>
+      <div class="separator"></div>
+      <a href="mailto:restaurantlucoroof@gmail.com" class="topbar-item link">
+        <div class="icon"><ion-icon name="mail-outline" aria-hidden="true"></ion-icon></div>
+        <span class="span">restaurantlucoroof@gmail.com</span>
+      </a>
+    </div>
+  </div>
+
+  <header class="header" data-header>
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="./assets/images/logo.svg" width="160" height="50" alt="LUCO - Ana Sayfa">
+      </a>
+      <nav class="navbar" data-navbar>
+        <button class="close-btn" aria-label="menüyü kapat" data-nav-toggler>
+          <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+        </button>
+        <a href="index.html" class="logo">
+          <img src="./assets/images/logo.svg" width="160" height="50" alt="LUCO - Ana Sayfa">
+        </a>
+        <ul class="navbar-list">
+          <li class="navbar-item">
+            <a href="index.html" class="navbar-link hover-underline">
+              <div class="separator"></div>
+              <span class="span" data-i18n="nav_home">Ana Sayfa</span>
+            </a>
+          </li>
+          <li class="navbar-item">
+            <a href="menu.html" class="navbar-link hover-underline active">
+              <div class="separator"></div>
+              <span class="span" data-i18n="nav_menu">Menü</span>
+            </a>
+          </li>
+          <li class="navbar-item">
+            <a href="index.html#about" class="navbar-link hover-underline">
+              <div class="separator"></div>
+              <span class="span" data-i18n="nav_about">Hakkımızda</span>
+            </a>
+          </li>
+          <li class="navbar-item">
+            <a href="gallery.html" class="navbar-link hover-underline">
+              <div class="separator"></div>
+              <span class="span" data-i18n="nav_chefs">Galeri</span>
+            </a>
+          </li>
+          <li class="navbar-item">
+            <a href="#" class="navbar-link hover-underline">
+              <div class="separator"></div>
+              <span class="span" data-i18n="nav_contact">İletişim</span>
+            </a>
+          </li>
+        </ul>
+        <div class="text-center">
+          <p class="headline-1 navbar-title">Bizi Ziyaret Edin</p>
+          <address class="body-4">Hoca Paşa, Ebussuud Cd. No:21, 34112 Fatih/İstanbul</address>
+          <p class="body-4 navbar-text">Açılış: 10:00 - 01:30</p>
+          <a href="mailto:restaurantlucoroof@gmail.com" class="body-4 sidebar-link">restaurantlucoroof@gmail.com</a>
+          <div class="separator"></div>
+          <p class="contact-label">Rezervasyon Talebi</p>
+          <a href="tel:+905380178474" class="body-1 contact-number hover-underline">+90 538 017 84 74</a>
+        </div>
+      </nav>
+      <!-- Language switcher (Turkish / English) -->
+      <div class="lang-wrapper">
+        <button class="lang-btn" data-lang-btn>
+          <ion-icon name="globe-outline" aria-hidden="true"></ion-icon>
+          <span class="span" data-lang-current>TR</span>
+          <ion-icon name="chevron-down-outline" aria-hidden="true"></ion-icon>
+        </button>
+
+        <ul class="lang-list" data-lang-list>
+          <li>
+            <a href="#" class="lang-item active" data-lang-link="tr">Türkçe</a>
+          </li>
+          <li>
+            <a href="#" class="lang-item" data-lang-link="en">English</a>
+          </li>
+        </ul>
+      </div>
+      <button class="nav-open-btn" aria-label="menüyü aç" data-nav-toggler>
+        <span class="line line-1"></span>
+        <span class="line line-2"></span>
+        <span class="line line-3"></span>
+      </button>
+      <div class="overlay" data-nav-toggler data-overlay></div>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <section class="section menu" aria-label="menu-label" id="menu">
+        <div class="container">
+          <p class="section-subtitle text-center label-2" data-i18n="menu_subtitle">Lezzet Yolculuğu</p>
+          <h2 class="headline-1 section-title text-center" data-i18n="menu_title">Zengin Menümüz</h2>
+
+          <!-- Çorbalar -->
+          <div class="menu-category">
+            <h3 class="title-2 category-title text-center" data-i18n="cat_soups">Çorbalar</h3>
+            <ul class="grid-list">
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_soup_day">Günün Çorbası</a>
+                      </h3>
+                      <span class="span title-2" data-i18n="price_soup_day">340 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_soup_lentil">Mercimek
+                          Çorbası</a></h3>
+                      <span class="span title-2" data-i18n="price_soup_lentil">340 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_soup_fish">Balık Çorbası</a>
+                      </h3>
+                      <span class="span title-2" data-i18n="price_soup_fish">540 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Soğuk Mezeler -->
+          <div class="menu-category">
+            <h3 class="title-2 category-title text-center" data-i18n="cat_cold_appetizers">Soğuk Mezeler</h3>
+            <ul class="grid-list">
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_ezme">Acılı Ezme</a></h3>
+                      <span class="span title-2" data-i18n="price_ezme">340 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_humus">Humus</a></h3>
+                      <span class="span title-2" data-i18n="price_humus">340 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_haydari">Haydari</a></h3>
+                      <span class="span title-2" data-i18n="price_haydari">340 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_patlican_sal">Patlıcan
+                          Salatası</a></h3>
+                      <span class="span title-2" data-i18n="price_patlican_sal">340 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_saksuka">Şakşuka</a></h3>
+                      <span class="span title-2" data-i18n="price_saksuka">340 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_hamsi">Soslu Hamsi</a></h3>
+                      <span class="span title-2" data-i18n="price_hamsi">560 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_kopoglu">Köpoğlu</a></h3>
+                      <span class="span title-2">340 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_atom">Atom</a></h3>
+                      <span class="span title-2">340 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_girit">Girit Ezme</a></h3>
+                      <span class="span title-2">380 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_al_biber">Közlenmiş Al
+                          Biber</a></h3>
+                      <span class="span title-2">340 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_semizotu">Semizotu Salatası</a>
+                      </h3>
+                      <span class="span title-2">340 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_yengec">Mavi Yengeç</a></h3>
+                      <span class="span title-2">ASK</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_istiridye">İstiridye</a></h3>
+                      <span class="span title-2">420 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_karisik_meze">Karışık Meze</a>
+                      </h3>
+                      <span class="span title-2" data-i18n="price_karisik_meze">1.600 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Ara Sıcaklar -->
+          <div class="menu-category">
+            <h3 class="title-2 category-title text-center" data-i18n="cat_hot_starters">Ara Sıcaklar</h3>
+            <ul class="grid-list">
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_sigara">Sigara Böreği</a></h3>
+                      <span class="span title-2" data-i18n="price_sigara">360 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_yengec_bacagi">Yengeç
+                          Bacağı</a></h3>
+                      <span class="span title-2">ASK</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_kalamar">Kalamar Tava</a></h3>
+                      <span class="span title-2" data-i18n="price_kalamar">1.240 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_karides_guvec">Tereyağında
+                          Karides Güveç</a></h3>
+                      <span class="span title-2" data-i18n="price_karides_guvec">1.080 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_hellim">Hellim Izgara</a></h3>
+                      <span class="span title-2">700 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_mantar">Mantar Güveç</a></h3>
+                      <span class="span title-2">680 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_jumbo_karides">Jumbo
+                          Karides</a></h3>
+                      <span class="span title-2">ASK</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_patates">Patates Kızartması</a>
+                      </h3>
+                      <span class="span title-2">380 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Salatalar -->
+          <div class="menu-category">
+            <h3 class="title-2 category-title text-center" data-i18n="cat_salads">Salatalar</h3>
+            <ul class="grid-list">
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_yunan_sal">Yunan Salatası</a>
+                      </h3>
+                      <span class="span title-2">650 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_coban_sal">Çoban Salatası</a>
+                      </h3>
+                      <span class="span title-2">540 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_gavurdagi">Gavurdağı
+                          Salatası</a></h3>
+                      <span class="span title-2">650 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_ton_sal">Ton Balıklı Salata</a>
+                      </h3>
+                      <span class="span title-2" data-i18n="price_ton_sal">720 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_roka_sal">Roka Salatası</a>
+                      </h3>
+                      <span class="span title-2" data-i18n="price_roka_sal">650 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_lucco_sal">Lucco Salatası</a>
+                      </h3>
+                      <span class="span title-2" data-i18n="price_lucco_sal">1.600 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_deniz_sal">Deniz Ürünleri
+                          Salata</a></h3>
+                      <span class="span title-2" data-i18n="price_deniz_sal">1.600 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Kebaplar ve Ana Yemekler -->
+          <div class="menu-category">
+            <h3 class="title-2 category-title text-center" data-i18n="cat_kebabs">Kebaplar ve Ana Yemekler</h3>
+            <ul class="grid-list">
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_adana">Adana Kebap</a></h3>
+                      <span class="span title-2" data-i18n="price_adana">840 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_kofte">Izgara Köfte</a></h3>
+                      <span class="span title-2" data-i18n="price_kofte">700 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_pirzola">Kuzu Pirzola</a></h3>
+                      <span class="span title-2" data-i18n="price_pirzola">1.800 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_tavuk_sis">Tavuk Şiş</a></h3>
+                      <span class="span title-2" data-i18n="price_tavuk_sis">640 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_karisik_kebap">Karışık Kebap (2
+                          Kişilik)</a></h3>
+                      <span class="span title-2" data-i18n="price_karisik_kebap">4.500 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_hunkar">Hünkar Beğendi</a></h3>
+                      <span class="span title-2" data-i18n="price_hunkar">1.560 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_cokertme">Çökertme Kebabı</a>
+                      </h3>
+                      <span class="span title-2" data-i18n="price_cokertme">1.560 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_incik">Kuzu İncik</a></h3>
+                      <span class="span title-2" data-i18n="price_incik">1.800 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_testi">Testi Kebabı</a></h3>
+                      <span class="span title-2" data-i18n="price_testi">3.200 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_osmanli">Osmanlı Güveci</a>
+                      </h3>
+                      <span class="span title-2" data-i18n="price_osmanli">1.480 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Vejeteryan Yemekleri -->
+          <div class="menu-category">
+            <h3 class="title-2 category-title text-center" data-i18n="cat_vegetarian">Vejeteryan Yemekleri</h3>
+            <ul class="grid-list">
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_veg_guvec">Vejeteryan Güveç</a></h3>
+                      <span class="span title-2" data-i18n="price_veg_guvec">640 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_veg_izgara">Sebze Izgara</a></h3>
+                      <span class="span title-2" data-i18n="price_veg_izgara">660 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_veg_testi">Vejeteryan Testi Kebabı</a></h3>
+                      <span class="span title-2" data-i18n="price_veg_testi">1.780 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Makarnalar -->
+          <div class="menu-category">
+            <h3 class="title-2 category-title text-center" data-i18n="cat_pastas">Makarnalar</h3>
+            <ul class="grid-list">
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_pasta_nap">Spagetti Napolitan</a></h3>
+                      <span class="span title-2" data-i18n="price_pasta_nap">540 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_pasta_sea">Deniz Mahsülleri Makarna</a></h3>
+                      <span class="span title-2" data-i18n="price_pasta_sea">1.400 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Uluslararası Mutfak -->
+          <div class="menu-category">
+            <h3 class="title-2 category-title text-center" data-i18n="cat_international">Uluslararası Mutfak</h3>
+            <ul class="grid-list">
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_steak_filet">Fileminyon Steak</a></h3>
+                      <span class="span title-2" data-i18n="price_steak_filet">1.680 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_steak_pepper">Biber Soslu Steak</a></h3>
+                      <span class="span title-2" data-i18n="price_steak_pepper">1.680 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Çocuk Menüsü -->
+          <div class="menu-category">
+            <h3 class="title-2 category-title text-center" data-i18n="cat_kids">Çocuk Menüsü</h3>
+            <ul class="grid-list">
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_kid_meat">Supermen (Köfte, Patates, Pilav)</a></h3>
+                      <span class="span title-2" data-i18n="price_kid_meat">540 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_kid_chicken">Baby Kids (Tavuk, Patates, Pilav)</a></h3>
+                      <span class="span title-2" data-i18n="price_kid_chicken">540 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Balıklar -->
+          <div class="menu-category">
+            <h3 class="title-2 category-title text-center" data-i18n="cat_fish">Balıklar</h3>
+            <ul class="grid-list">
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_fish_cupra">Çupra (Izgara)</a></h3>
+                      <span class="span title-2" data-i18n="price_fish_cupra">1.200 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_fish_levrek">Levrek (Izgara)</a></h3>
+                      <span class="span title-2" data-i18n="price_fish_levrek">1.200 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_fish_somon">Somon (Izgara)</a></h3>
+                      <span class="span title-2" data-i18n="price_fish_somon">1.400 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_fish_barbun">Barbun</a></h3>
+                      <span class="span title-2" data-i18n="price_fish_barbun">ASK</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_fish_lufer">Lüfer</a></h3>
+                      <span class="span title-2" data-i18n="price_fish_lufer">1.800 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_fish_ahtapot">Ahtapot Güveç</a></h3>
+                      <span class="span title-2" data-i18n="price_fish_ahtapot">1.640 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_fish_kilic">Kılıç Şiş</a></h3>
+                      <span class="span title-2" data-i18n="price_fish_kilic">ASK</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_fish_karides">Karides Güveç</a></h3>
+                      <span class="span title-2" data-i18n="price_fish_karides">1.400 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_fish_kalamar_dolma">Kalamar Dolma</a></h3>
+                      <span class="span title-2" data-i18n="price_fish_kalamar_dolma">1.840 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Tatlılar -->
+          <div class="menu-category">
+            <h3 class="title-2 category-title text-center" data-i18n="cat_desserts">Tatlılar</h3>
+            <ul class="grid-list">
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_kunefe">Künefe</a></h3>
+                      <span class="span title-2" data-i18n="price_kunefe">740 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_baklava">Baklava</a></h3>
+                      <span class="span title-2" data-i18n="price_baklava">740 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_katmer">Katmer</a></h3>
+                      <span class="span title-2" data-i18n="price_katmer">740 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_dondurma">Dondurma</a></h3>
+                      <span class="span title-2" data-i18n="price_dondurma">740 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="menu-card hover:card">
+                  <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                    <span>Resim Gelecek</span>
+                  </figure>
+                  <div>
+                    <div class="title-wrapper">
+                      <h3 class="title-3"><a href="#" class="card-title" data-i18n="item_meyve">Meyve Tabağı</a></h3>
+                      <span class="span title-2" data-i18n="price_meyve">840 TL</span>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="footer section has-bg-image text-center"
+    style="background-image: url('./assets/images/footer-bg.jpg')">
+    <div class="container">
+      <div class="footer-top grid-list">
+        <div class="footer-brand has-before has-after">
+          <a href="index.html" class="logo">
+            <img src="./assets/images/logo.svg" width="160" height="50" loading="lazy" alt="LUCO">
+          </a>
+          <address class="body-4">Hoca Paşa, Ebussuud Cd. No:21, 34112 Fatih/İstanbul</address>
+          <a href="mailto:restaurantlucoroof@gmail.com" class="body-4 contact-link">restaurantlucoroof@gmail.com</a>
+          <a href="tel:+905380178474" class="body-4 contact-link"><span
+              data-i18n="contact_reservation_label">Rezervasyon Talebi</span> : +90 538 017 84 74</a>
+          <p class="body-4" data-i18n="footer_hours">Açılış : 10:00 - 01:30</p>
+          <div class="wrapper">
+            <div class="separator"></div>
+            <div class="separator"></div>
+            <div class="separator"></div>
+          </div>
+          <p class="title-1" data-i18n="footer_newsletter_title">Haberler ve Teklifler Alın</p>
+          <p class="label-1" data-i18n="footer_newsletter_text">Bize abone olun ve <span class="span">%25 İndirim
+              kazanın.</span></p>
+          <form action="" class="input-wrapper">
+            <div class="icon-wrapper">
+              <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
+              <input type="email" name="email_address" placeholder="E-posta adresiniz" autocomplete="off"
+                class="input-field">
+            </div>
+            <button type="submit" class="btn btn-secondary">
+              <span class="text text-1" data-i18n="footer_subscribe">Abone Ol</span>
+              <span class="text text-2" aria-hidden="true" data-i18n="footer_subscribe">Abone Ol</span>
+            </button>
+          </form>
+        </div>
+        <ul class="footer-list">
+          <li><a href="index.html" class="label-2 footer-link hover-underline">Ana Sayfa</a></li>
+          <li><a href="menu.html" class="label-2 footer-link hover-underline">Menü</a></li>
+          <li><a href="index.html#about" class="label-2 footer-link hover-underline">Hakkımızda</a></li>
+          <li><a href="gallery.html" class="label-2 footer-link hover-underline" data-i18n="footer_chefs">Galeri</a></li>
+          <li><a href="#" class="label-2 footer-link hover-underline" data-i18n="footer_contact">İletişim</a></li>
+        </ul>
+        <ul class="footer-list">
+          <li><a href="#" class="label-2 footer-link hover-underline">Facebook</a></li>
+          <li><a href="#" class="label-2 footer-link hover-underline">Instagram</a></li>
+          <li><a href="#" class="label-2 footer-link hover-underline">Twitter</a></li>
+          <li><a href="#" class="label-2 footer-link hover-underline">Youtube</a></li>
+          <li><a href="#" class="label-2 footer-link hover-underline">Google Map</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+
+  <a href="#top" class="back-top-btn active" aria-label="başa dön" data-back-top-btn>
+    <ion-icon name="chevron-up" aria-hidden="true"></ion-icon>
+  </a>
+
+  <script src="./assets/js/script.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
